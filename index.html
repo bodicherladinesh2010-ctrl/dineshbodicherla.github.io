@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dinesh Bodicherla | Student Builder & AI Explorer</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #131a2a;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --border: #1e293b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 0 20px;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .logo {
+      font-weight: 700;
+      font-size: 1.2rem;
+      letter-spacing: -0.5px;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .logo span { color: var(--accent); }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: var(--accent); }
+
+    /* Hero Section */
+    .hero {
+      padding: 80px 0 60px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: 2.8rem;
+      line-height: 1.15;
+      margin-bottom: 18px;
+      letter-spacing: -1px;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.15rem;
+      max-width: 640px;
+      margin-bottom: 30px;
+    }
+    .btn-group {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: all 0.2s;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #0b0f19;
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover { border-color: var(--accent); }
+
+    /* Sections */
+    section {
+      padding: 50px 0;
+      border-top: 1px solid var(--border);
+    }
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 24px;
+      letter-spacing: -0.5px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+    }
+    .card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+    .tag {
+      font-size: 0.78rem;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.1);
+      padding: 4px 10px;
+      border-radius: 6px;
+      display: inline-block;
+    }
+
+    /* Footer */
+    footer {
+      padding: 40px 0;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .socials {
+      margin-bottom: 16px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    .socials a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .socials a:hover { color: var(--accent); }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 2.1rem; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="#" class="logo">Dinesh<span>.</span></a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#learning">Learning</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <span class="badge">Student Builder • AI & Tech Explorer</span>
+        <h1>Hi, I'm Dinesh Bodicherla.</h1>
+        <p>
+          I build practical AI tools, learn software development in public, and share simple tech tutorials to help students turn ideas into real projects.
+        </p>
+        <div class="btn-group">
+          <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        </div>
+      </div>
+
+      <section id="about">
+        <h2>About Me</h2>
+        <div class="card">
+          <p style="margin-bottom: 0;">
+            I'm Dinesh Bodicherla—passionate about artificial intelligence, coding, and building useful digital products from scratch. My goal is to master core programming fundamentals, create AI-powered tools that solve everyday student and community problems, and document everything I learn along the way.
+          </p>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>Projects & Experiments</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>AI Study Helper (In Progress)</h3>
+            <p>A smart assistant designed to summarize textbook chapters into quick revision notes and practice quizzes.</p>
+            <span class="tag">Python • AI APIs</span>
+          </div>
+          <div class="card">
+            <h3>Personal Portfolio Website</h3>
+            <p>My official hub built from scratch with HTML & CSS to showcase my projects, notes, and tech journey.</p>
+            <span class="tag">HTML • CSS • GitHub Pages</span>
+          </div>
+          <div class="card">
+            <h3>Next AI Project</h3>
+            <p>Currently experimenting with prompt engineering and automation workflows to solve real-world problems.</p>
+            <span class="tag">Coming Soon</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="learning">
+        <h2>What I'm Learning & Sharing</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Python & Web Basics</h3>
+            <p>Building strong foundations in logic, APIs, and web development before scaling into complex AI apps.</p>
+          </div>
+          <div class="card">
+            <h3>Building in Public</h3>
+            <p>Sharing short tutorials, project demos, and beginner-friendly AI tips for fellow students.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Connect With Me</h2>
+        <div class="card">
+          <p>Want to collaborate on a project, share feedback, or talk about AI and tech? Reach out anytime.</p>
+          <a href="mailto:your.email@example.com" class="btn btn-primary">Email Me</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="socials">
+        <a href="https://github.com/" target="_blank">GitHub</a>
+        <a href="https://youtube.com/" target="_blank">YouTube</a>
+        <a href="https://instagram.com/" target="_blank">Instagram</a>
+        <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+      </div>
+      <p>© 2026 Dinesh Bodicherla. Built and hosted for free.</p>
+    </footer>
+  </div>
+</body>
+</html>
